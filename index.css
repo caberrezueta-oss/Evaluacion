@@ -1,0 +1,77 @@
+body{
+    margin:0;
+    background:purple;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+}
+
+.contenedor{
+    width:520px;
+    background:white;
+    display:flex;
+    flex-direction:column;
+}
+
+.titulo{
+    background:#3da655;
+    color:white;
+    text-align:center;
+    font-size:70px;
+    padding:40px 0;
+}
+
+.jugadores{
+    display:flex;
+}
+
+.jugador{
+    flex:1;
+    background:#d9d9d9;
+    text-align:center;
+    padding:35px 0;
+    border-right:2px solid black;
+}
+
+.jugador:last-child{
+    border-right:none;
+}
+
+.circulo{
+    width:90px;
+    height:90px;
+    background:black;
+    border-radius:50%;
+    margin:0 auto 10px auto;
+}
+
+.anio{
+    background:#3b7ddd;
+    color:white;
+    text-align:center;
+    font-size:80px;
+    padding:60px 0;
+}
+
+.negro{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.caja{
+    background:white;
+    border-radius:40px;
+    height:180px;
+    margin-top:20px;
+}
+
+.menu{
+    background:#3da655;
+    color:white;
+    display:flex;
+    justify-content:space-around;
+    padding:18px 0;
+    font-weight:bold;
+}
